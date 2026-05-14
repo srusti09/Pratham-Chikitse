@@ -1,0 +1,9 @@
+R_DEF: Internal format may change without notice
+local
+color deep_green
+color emergency_red
+color ink
+color paper
+drawable ic_launcher
+string app_name
+style AppTheme

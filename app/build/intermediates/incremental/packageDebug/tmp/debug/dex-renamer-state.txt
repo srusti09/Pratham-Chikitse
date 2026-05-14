@@ -1,0 +1,7 @@
+#Thu May 14 21:59:14 IST 2026
+base.0=C\:\\Users\\srust\\Documents\\Codex\\2026-05-14\\files-mentioned-by-the-user-pratham\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.1=C\:\\Users\\srust\\Documents\\Codex\\2026-05-14\\files-mentioned-by-the-user-pratham\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\5\\classes.dex
+path.0=0/classes.dex
+path.1=5/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex

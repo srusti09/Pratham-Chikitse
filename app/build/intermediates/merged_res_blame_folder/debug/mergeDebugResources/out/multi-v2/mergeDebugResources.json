@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.mindmatrix.prathamchikitse.app-debug-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "C:\\Users\\srust\\Documents\\Codex\\2026-05-14\\files-mentioned-by-the-user-pratham\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "53",
+                        "endOffsets": "65"
+                    },
+                    "to": {
+                        "startLines": "6",
+                        "startColumns": "4",
+                        "startOffsets": "226",
+                        "endColumns": "53",
+                        "endOffsets": "275"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\srust\\Documents\\Codex\\2026-05-14\\files-mentioned-by-the-user-pratham\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "7",
+                        "endColumns": "12",
+                        "endOffsets": "426"
+                    },
+                    "to": {
+                        "startLines": "7",
+                        "startColumns": "4",
+                        "startOffsets": "280",
+                        "endLines": "13",
+                        "endColumns": "12",
+                        "endOffsets": "690"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\srust\\Documents\\Codex\\2026-05-14\\files-mentioned-by-the-user-pratham\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "2,1,3,4",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "64,16,109,147",
+                        "endColumns": "44,47,37,39",
+                        "endOffsets": "104,59,142,182"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,100,148,186",
+                        "endColumns": "44,47,37,39",
+                        "endOffsets": "95,143,181,221"
+                    }
+                }
+            ]
+        }
+    ]
+}

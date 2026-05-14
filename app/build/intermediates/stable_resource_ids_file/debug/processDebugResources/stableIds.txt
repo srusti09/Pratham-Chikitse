@@ -1,0 +1,7 @@
+com.mindmatrix.prathamchikitse:style/AppTheme = 0x7f040000
+com.mindmatrix.prathamchikitse:string/app_name = 0x7f030000
+com.mindmatrix.prathamchikitse:drawable/ic_launcher = 0x7f020000
+com.mindmatrix.prathamchikitse:color/paper = 0x7f010003
+com.mindmatrix.prathamchikitse:color/ink = 0x7f010002
+com.mindmatrix.prathamchikitse:color/emergency_red = 0x7f010001
+com.mindmatrix.prathamchikitse:color/deep_green = 0x7f010000
