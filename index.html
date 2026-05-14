@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pratham-Chikitse</title>
+  <style>
+    :root {
+      --red: #b42318;
+      --green: #116149;
+      --ink: #17202a;
+      --paper: #fff8ee;
+      --line: #ded8cf;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.55;
+    }
+
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .wrap {
+      width: min(1080px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .hero {
+      min-height: 92vh;
+      display: grid;
+      grid-template-columns: 1fr 360px;
+      gap: 48px;
+      align-items: center;
+      padding: 44px 0;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(38px, 6vw, 72px);
+      line-height: 1;
+      letter-spacing: 0;
+      color: var(--red);
+    }
+
+    .subtitle {
+      font-size: 20px;
+      max-width: 680px;
+      margin: 0 0 28px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 18px;
+      color: #ffffff;
+      background: var(--red);
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+    }
+
+    .button.secondary {
+      background: var(--green);
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 700px;
+    }
+
+    .fact {
+      border: 1px solid var(--line);
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 14px;
+    }
+
+    .fact strong {
+      display: block;
+      font-size: 24px;
+      color: var(--green);
+    }
+
+    .phone {
+      background: #20242b;
+      border-radius: 34px;
+      padding: 16px;
+      box-shadow: 0 16px 50px rgba(23, 32, 42, 0.18);
+    }
+
+    .screen {
+      background: var(--paper);
+      border-radius: 24px;
+      min-height: 620px;
+      overflow: hidden;
+      border: 5px solid #111318;
+    }
+
+    .appbar {
+      background: var(--red);
+      color: #ffffff;
+      padding: 22px 18px;
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .tiles {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 16px;
+    }
+
+    .tile {
+      min-height: 82px;
+      border-radius: 8px;
+      background: var(--red);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-weight: 700;
+      padding: 10px;
+    }
+
+    .panel {
+      margin: 0 16px 16px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px;
+    }
+
+    .panel h2 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: var(--green);
+    }
+
+    main {
+      background: #ffffff;
+      border-top: 1px solid var(--line);
+      padding: 42px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+      background: #ffffff;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--green);
+    }
+
+    footer {
+      padding: 22px 0;
+      border-top: 1px solid var(--line);
+      color: #4b5563;
+      font-size: 14px;
+    }
+
+    @media (max-width: 840px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        min-height: auto;
+      }
+
+      .phone {
+        max-width: 360px;
+      }
+
+      .facts,
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <section class="wrap hero">
+      <div>
+        <h1>Pratham-Chikitse</h1>
+        <p class="subtitle">An offline Android first-aid emergency guide with Kannada and English instructions, audio guidance, and simulated nearby hospital support.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/srusti09/Pratham-Chikitse">View GitHub</a>
+          <a class="button secondary" href="Pratham_Chikitse_PRD_Document.pdf">Open PRD</a>
+        </div>
+        <div class="facts">
+          <div class="fact"><strong>20</strong> emergency categories</div>
+          <div class="fact"><strong>2</strong> languages supported</div>
+          <div class="fact"><strong>Offline</strong> core app content</div>
+        </div>
+      </div>
+      <div class="phone" aria-label="App preview">
+        <div class="screen">
+          <div class="appbar">Pratham Chikitse</div>
+          <div class="tiles">
+            <div class="tile">Snake Bite</div>
+            <div class="tile">Choking</div>
+            <div class="tile">Burn</div>
+            <div class="tile">Heart Attack</div>
+            <div class="tile">Fracture</div>
+            <div class="tile">Bleeding</div>
+          </div>
+          <div class="panel">
+            <h2>Step-by-step help</h2>
+            <p>Simple first-aid actions with Do's and Don'ts designed for stressful situations.</p>
+          </div>
+          <div class="panel">
+            <h2>Audio mode</h2>
+            <p>Text-to-Speech reads instructions aloud so users can focus on the patient.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="wrap">
+      <h2>Project Highlights</h2>
+      <div class="grid">
+        <div class="card">
+          <h2>Offline First</h2>
+          <p>Emergency content is bundled inside the Android app so it remains available during network failure.</p>
+        </div>
+        <div class="card">
+          <h2>Bilingual Access</h2>
+          <p>Users can switch between Kannada and English for clearer local-language understanding.</p>
+        </div>
+        <div class="card">
+          <h2>Emergency Ready</h2>
+          <p>Large tiles, readable steps, one-tap audio, and hospital information support fast action.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">MindMatrix VTU Internship Program | Android App Development using GenAI</div>
+  </footer>
+</body>
+</html>
